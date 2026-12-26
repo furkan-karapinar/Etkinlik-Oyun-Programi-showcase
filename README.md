@@ -6,9 +6,9 @@
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![Test](https://img.shields.io/badge/otomatik_test-200%2B-2ea44f)
 
-[![Etkinlik Oyun Programı tanıtım filminin kapağı](assets/kapak.png)](assets/tanitim.mp4)
+https://github.com/user-attachments/assets/a9262444-b3c1-4c38-95f5-935982216ac5
 
-▶ [Tanıtım filmini izle](assets/tanitim.mp4) (1 dk 28 sn, sesli) · [altyazı](assets/tanitim-altyazi.srt)
+Tanıtım filmi: 1 dk 28 sn, sesli · [filmi indir](assets/tanitim.mp4?raw=true) · [altyazı](assets/tanitim-altyazi.srt)
 
 **Durum:** Etkinliklerde kullanılıyor, satışa hazırlanıyor. Kaynak kodu kapalı, bu sayfa projeyi anlatıyor.
 
