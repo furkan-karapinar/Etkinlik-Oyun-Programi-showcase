@@ -1,0 +1,103 @@
+﻿1
+00:00:00,350 --> 00:00:05,065
+Bir organizasyon firması, etkinliklerinde ilgi
+çekecek, oyunlarla dolu bir ekran istiyordu.
+
+2
+00:00:05,535 --> 00:00:10,146
+Ellerinde WinForms ile yazılmış bir program
+vardı, ama istedikleri görüntüyü vermiyordu.
+
+3
+00:00:10,616 --> 00:00:13,661
+WinForms'ta üst üste binen animasyonlar titreyebiliyor.
+
+4
+00:00:13,861 --> 00:00:16,542
+Bu yüzden programı Electron ile sıfırdan yazdım.
+
+5
+00:00:17,012 --> 00:00:20,588
+Perdeler, ışıklar, müzik ve on bir oyunla, ekran bir sahneye dönüştü.
+
+6
+00:00:21,058 --> 00:00:23,545
+İçerikler için ayrı bir yönetim programı yaptım.
+
+7
+00:00:23,745 --> 00:00:27,579
+Firma her müşterisine ayrı içerik hazırlıyor, istediğini iki tıkla açıyor.
+
+8
+00:00:28,049 --> 00:00:30,847
+Bazı etkinliklerde aynı sorular herkese uymayabiliyor.
+
+9
+00:00:31,047 --> 00:00:34,173
+Örneğin çocuklar da olabiliyor, Türkçe bilmeyen konuklar da.
+
+10
+00:00:34,643 --> 00:00:36,546
+İçeriklere alt kategoriler ekledim.
+
+11
+00:00:36,746 --> 00:00:39,855
+Oyuna girerken grup seçiliyor, yalnız onun soruları geliyor.
+
+12
+00:00:40,325 --> 00:00:43,175
+Firma şimdi programı, makinesiyle satmaya hazırlanıyor.
+
+13
+00:00:43,375 --> 00:00:45,285
+Kopyalanmasını da önlemek gerekiyordu.
+
+14
+00:00:45,755 --> 00:00:48,294
+Her makineye özel bir lisans anahtarı üretiliyor.
+
+15
+00:00:48,494 --> 00:00:50,618
+Bu anahtar başka bilgisayarda çalışmıyor.
+
+16
+00:00:51,088 --> 00:00:54,974
+Ama Electron programlarının içi açılabiliyor, lisans tek başına yetmiyordu.
+
+17
+00:00:55,444 --> 00:01:00,314
+Bu yüzden makineye, kimin neye erişeceğini
+kendim belirlediğim bir Linux kurulumu hazırladım.
+
+18
+00:01:00,784 --> 00:01:03,484
+Kullanıcı hesabı oyunun program dosyalarına giremiyor.
+
+19
+00:01:03,684 --> 00:01:06,388
+Disk de başka bilgisayarda açılmasın diye şifreli.
+
+20
+00:01:06,858 --> 00:01:10,070
+Firma tek programla, her müşterisine özel bir eğlence sunuyor.
+
+21
+00:01:10,270 --> 00:01:13,120
+İçeriği kendisi hazırlıyor, yazılımcıya gerek kalmıyor.
+
+22
+00:01:13,590 --> 00:01:15,041
+Davetlilerin tepkisi olumlu.
+
+23
+00:01:15,241 --> 00:01:18,039
+Satış başlayınca, yeni bir gelir kapısı da açılabilir.
+
+24
+00:01:18,509 --> 00:01:22,291
+Programı tek başıma geliştirdim, firmanın sitesini de aynı havada yaptım.
+
+25
+00:01:22,761 --> 00:01:26,492
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
